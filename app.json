@@ -1,0 +1,8 @@
+{
+  "android": {
+    "package": "com.anonymous.campusconnect"
+  },
+  "ios": {
+    "bundleIdentifier": "com.anonymous.campusconnect"
+  }
+}
